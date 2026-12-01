@@ -31,13 +31,13 @@ const fr = {
 	timelineLabel: "Parcourir les siècles",
 	methodTitle: "Comment lire ces chiffres",
 	methodCorpus:
-		"{scanned} œuvres et objets analysés, dont {dated} datables. {withCreature} mentionnent au moins un de ces animaux dans leur titre, leur sujet ou leur description ; {undated} d’entre eux, sans date exploitable, ne figurent pas sur la frise.",
+		"Les trois graphiques reposent sur {scanned} œuvres et objets, dont {dated} datables. Dans le bestiaire, {withCreature} mentionnent au moins un de ses animaux dans leur titre, leur sujet ou leur description ; {undated} d’entre eux, sans date exploitable, ne figurent pas sur la frise.",
 	methodShare:
-		"La part se calcule parmi toutes les mentions d’animaux de la période, y compris ceux que vous avez masqués. Une œuvre montrant un chien et un cheval compte pour chacun.",
+		"Dans le bestiaire, la part se calcule parmi toutes les mentions d’animaux de la période, y compris ceux que vous avez masqués. Une œuvre montrant un chien et un cheval compte pour chacun.",
 	methodSplit:
-		"Une œuvre datée de plusieurs siècles est répartie à parts égales entre eux, comme celles qui ne portent qu’une étiquette (« gallo-romain ») sur toute la durée de cette période. Les monnaies et les spécimens de sciences naturelles sont exclus partout, car un trésor monétaire peut écraser tout un siècle. Sont aussi écartés les faux amis repérés : dragons de cavalerie, chien de fusil, fer à cheval, serpent (l’instrument)…",
+		"Dans les trois graphiques, une œuvre datée de plusieurs siècles est répartie à parts égales entre eux, comme celles qui ne portent qu’une étiquette (« gallo-romain ») sur toute la durée de cette période. Les monnaies et les spécimens de sciences naturelles sont exclus partout, car un trésor monétaire peut écraser tout un siècle. Pour le bestiaire, sont aussi écartés les faux amis repérés : dragons de cavalerie, chien de fusil, fer à cheval, serpent (l’instrument)…",
 	methodBias:
-		"Ces chiffres reflètent ce que les musées ont conservé et décrit, pas ce que chaque époque a réellement représenté. Avant le 15e siècle, la plupart des siècles comptent moins de 300 mentions, à peine quelques dizaines du 7e au 11e, comme 290 pour le 21e, encore inachevé. Leurs parts sont fragiles.",
+		"Ces chiffres reflètent ce que les musées ont conservé et décrit, pas ce que chaque époque a réellement représenté. Dans le bestiaire, avant le 15e siècle, la plupart des siècles comptent moins de 300 mentions, à peine quelques dizaines du 7e au 11e, comme 290 pour le 21e, encore inachevé. Leurs parts sont fragiles.",
 	source:
 		"Source : base Joconde, ministère de la Culture, téléchargée le {date}.",
 	langSwitch: "Choisir la langue",
@@ -122,13 +122,13 @@ const en: Record<Key, string> = {
 	timelineLabel: "Browse the centuries",
 	methodTitle: "How to read these numbers",
 	methodCorpus:
-		"{scanned} works and objects analyzed, {dated} of them datable. {withCreature} mention at least one of these animals in their title, subject or description; {undated} of those have no usable date and stay off the timeline.",
+		"The three charts draw on {scanned} works and objects, {dated} of them datable. In the bestiary, {withCreature} mention at least one of its animals in their title, subject or description; {undated} of those have no usable date and stay off the timeline.",
 	methodShare:
-		"Shares are computed among all animal mentions in the period, including those you have hidden. A work showing a dog and a horse counts for both.",
+		"In the bestiary, shares are computed among all animal mentions in the period, including those you have hidden. A work showing a dog and a horse counts for both.",
 	methodSplit:
-		"A work dated across several centuries is split evenly between them, as are works carrying only a label (“Gallo-Roman”) across the whole of that period. Coins and natural history specimens are excluded throughout, because a single hoard can swamp a whole century. So are the false friends we found: cavalry dragoons, gun hammers (“chien”), horseshoe shapes, the serpent wind instrument…",
+		"In all three charts, a work dated across several centuries is split evenly between them, as are works carrying only a label (“Gallo-Roman”) across the whole of that period. Coins and natural history specimens are excluded throughout, because a single hoard can swamp a whole century. The bestiary also leaves out the false friends we found: cavalry dragoons, gun hammers (“chien”), horseshoe shapes, the serpent wind instrument…",
 	methodBias:
-		"These numbers reflect what museums kept and described, not what each era actually depicted. Before the 15th century, most centuries have fewer than 300 mentions, barely a few dozen from the 7th to the 11th, and the unfinished 21st has 290. Their shares are fragile.",
+		"These numbers reflect what museums kept and described, not what each era actually depicted. In the bestiary, before the 15th century, most centuries have fewer than 300 mentions, barely a few dozen from the 7th to the 11th, and the unfinished 21st has 290. Their shares are fragile.",
 	source:
 		"Source: Joconde database, French Ministry of Culture, retrieved on {date}.",
 	langSwitch: "Choose language",
